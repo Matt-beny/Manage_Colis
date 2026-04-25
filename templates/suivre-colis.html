@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+
+{% block content %}
+
+      <div class="container-fluid">
+        <div class="container-fluid">
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title fw-semibold mb-4">Suivre un colis</h5>
+              <div class="card">
+                <div class="card-body">
+                  <form>
+                    <div class="mb-3">
+                      <label for="exampleInputCode" class="form-label">Saisissez le code de votre colis</label>
+                      <input type="text" class="form-control" id="exampleInputCode" aria-describedby="emailHelp">
+                      <div id="emailHelp" class="form-text">Veuillez saisir le code que votre expéditeur vous a communiqué.</div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Suivre le colis</button>
+                  </form>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+
+{% endblock content %}
